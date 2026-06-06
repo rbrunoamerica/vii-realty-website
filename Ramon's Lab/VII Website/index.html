@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>VII Realty | Real Estate Solutions · Redevelopment · Improving Communities</title>
+  <meta name="description" content="VII Realty specializes in residential real estate acquisition, redevelopment, and community improvement across NC, GA, PA, FL, and NJ." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="images/image.png" alt="ViiRealty" class="site-logo" />
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
+      <li><a href="#markets" data-i18n="nav.markets">Markets</a></li>
+      <li><a href="#process" data-i18n="nav.process">Our Process</a></li>
+      <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-outline" data-i18n="nav.cta">Get Started</a>
+    </div>
+
+    <button class="lang-toggle" id="langToggle" aria-label="Switch language">ES</button>
+
+    <div class="hamburger" id="hamburger" aria-label="Open menu" data-i18n-aria="nav.open_menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu" data-i18n-aria="nav.close_menu">&times;</button>
+  <a href="#services" data-i18n="nav.services">Services</a>
+  <a href="#markets" data-i18n="nav.markets">Markets</a>
+  <a href="#process" data-i18n="nav.process">Our Process</a>
+  <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+  <a href="#about" data-i18n="nav.about">About</a>
+  <a href="#contact" data-i18n="nav.contact">Contact</a>
+  <a href="#contact" class="btn btn-primary" data-i18n="nav.cta">Get Started</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-shapes"></div>
+  <div class="container">
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <div class="hero-badge" data-animate>
+          <div class="hero-badge-dot"></div>
+          <span data-i18n="hero.badge">Active Nationwide</span>
+        </div>
+
+        <h1 class="hero-title" data-animate data-delay="1" data-i18n-html="hero.title">
+          We <span class="accent">Transform</span><br />
+          Properties &amp;<br />
+          Communities
+        </h1>
+
+        <p class="hero-desc" data-animate data-delay="2" data-i18n="hero.desc">
+          VII Realty acquires homes, executes high-impact renovations, and delivers results that uplift neighborhoods across the Southeast and Mid-Atlantic.
+        </p>
+
+        <div class="hero-actions" data-animate data-delay="3">
+          <a href="#contact" class="btn btn-primary" data-i18n-html="hero.btn_sell">&#9654; Sell Your Property</a>
+          <a href="#portfolio" class="btn btn-outline" data-i18n="hero.btn_portfolio">View Portfolio</a>
+        </div>
+
+        <div class="hero-stats" data-animate data-delay="4">
+          <div>
+            <div class="hero-stat-label" data-i18n="hero.stat1_label">Transforming many properties nationwide</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">
+              <span data-target="98" data-suffix="%">0%</span>
+            </div>
+            <div class="hero-stat-label" data-i18n="hero.stat3_label">Seller Satisfaction</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Before / After Visual -->
+      <div class="before-after" data-animate data-delay="2">
+        <div class="ba-panels">
+          <div class="ba-panel ba-panel-before">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#2a3540 0%,#3d4f60 100%);display:flex;align-items:center;justify-content:center;">
+              <svg width="140" height="110" viewBox="0 0 140 110" fill="none" opacity="0.25">
+                <rect x="10" y="40" width="120" height="65" rx="2" fill="#7A9BB5"/>
+                <polygon points="70,5 5,45 135,45" fill="#5A8BA8"/>
+                <rect x="55" y="65" width="30" height="40" fill="#4A7A96"/>
+                <rect x="20" y="55" width="25" height="20" fill="#4A7A96"/>
+                <rect x="95" y="55" width="25" height="20" fill="#4A7A96"/>
+              </svg>
+            </div>
+            <div class="ba-label" data-i18n="hero.before">Before</div>
+          </div>
+          <div class="ba-panel ba-panel-after">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#0D3D6E 0%,#1E6FAA 100%);display:flex;align-items:center;justify-content:center;">
+              <svg width="140" height="110" viewBox="0 0 140 110" fill="none" opacity="0.5">
+                <rect x="10" y="40" width="120" height="65" rx="2" fill="#5BAEE8"/>
+                <polygon points="70,5 5,45 135,45" fill="#1E9FE8"/>
+                <rect x="55" y="65" width="30" height="40" fill="#1576B5"/>
+                <rect x="20" y="55" width="25" height="20" fill="#1576B5"/>
+                <rect x="95" y="55" width="25" height="20" fill="#1576B5"/>
+                <rect x="60" y="30" width="20" height="15" fill="rgba(255,255,255,0.2)" rx="1"/>
+              </svg>
+            </div>
+            <div class="ba-label" data-i18n="hero.after">After</div>
+          </div>
+        </div>
+
+        <div class="ba-divider">
+          <div class="ba-divider-icon">&#8644;</div>
+        </div>
+
+        <div class="ba-tag" data-i18n-html="hero.roi">&#9733; Avg. 34% ROI</div>
+
+        <div class="ba-states">
+          <span class="ba-states-label" data-i18n="hero.active_markets">Active markets</span>
+          <div class="ba-state-pills">
+            <span class="ba-state-pill">NC</span>
+            <span class="ba-state-pill">GA</span>
+            <span class="ba-state-pill">PA</span>
+            <span class="ba-state-pill">FL</span>
+            <span class="ba-state-pill">NJ</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee-bar">
+  <div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="0"> Real Estate Solutions</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="1"> Redevelopment</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="2"> Improving Communities</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="3"> North Carolina</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="4"> Georgia</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="5"> Pennsylvania</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="6"> Florida</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="7"> New Jersey</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="8"> Visualize · Initiate · Innovate</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="9"> Fast Closings</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="10"> Cash Offers</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="11"> As-Is Purchases</span></div>
+    <!-- Second copy (seamless loop) -->
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="0"> Real Estate Solutions</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="1"> Redevelopment</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="2"> Improving Communities</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="3"> North Carolina</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="4"> Georgia</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="5"> Pennsylvania</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="6"> Florida</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="7"> New Jersey</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="8"> Visualize · Initiate · Innovate</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="9"> Fast Closings</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="10"> Cash Offers</span></div>
+    <div class="marquee-item"><span class="marquee-dot"></span><span data-i18n-marquee="11"> As-Is Purchases</span></div>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-header" data-animate>
+      <span class="section-label" data-i18n="services.label">What We Do</span>
+      <h2 class="section-title" data-i18n="services.title">Full-Spectrum Real Estate Services</h2>
+      <p class="section-sub" data-i18n="services.sub">From acquisition to renovation to resale — we handle every step of the transformation process.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-animate data-delay="1">
+        <div class="service-icon">&#127968;</div>
+        <h3 data-i18n="services.card1_title">Property Acquisition</h3>
+        <p data-i18n="services.card1_desc">We purchase residential properties in any condition — distressed, inherited, vacant, or simply unwanted. Fast, fair cash offers with no commissions or repairs needed.</p>
+      </div>
+
+      <div class="service-card" data-animate data-delay="2">
+        <div class="service-icon">&#128296;</div>
+        <h3 data-i18n="services.card2_title">Renovation &amp; Redevelopment</h3>
+        <p data-i18n="services.card2_desc">Our trusted contractor network delivers high-quality renovations that maximize property value while modernizing homes to meet current buyer expectations.</p>
+      </div>
+
+      <div class="service-card" data-animate data-delay="3">
+        <div class="service-icon">&#128200;</div>
+        <h3 data-i18n="services.card3_title">Investment Strategy</h3>
+        <p data-i18n="services.card3_desc">We identify high-upside opportunities using market data and local expertise to ensure every acquisition delivers strong returns for all stakeholders.</p>
+      </div>
+
+      <div class="service-card" data-animate data-delay="1">
+        <div class="service-icon">&#129309;</div>
+        <h3 data-i18n="services.card4_title">Community Development</h3>
+        <p data-i18n="services.card4_desc">Our work goes beyond profit — we revitalize neglected properties, improve neighborhood aesthetics, and contribute to stronger, safer communities.</p>
+      </div>
+
+      <div class="service-card" data-animate data-delay="2">
+        <div class="service-icon">&#128205;</div>
+        <h3 data-i18n="services.card5_title">Multi-State Operations</h3>
+        <p data-i18n="services.card5_desc">With active operations in NC, GA, PA, FL, and NJ, we leverage deep regional knowledge and established local networks to close deals efficiently.</p>
+      </div>
+
+      <div class="service-card" data-animate data-delay="3">
+        <div class="service-icon">&#9889;</div>
+        <h3 data-i18n="services.card6_title">Fast &amp; Flexible Closings</h3>
+        <p data-i18n="services.card6_desc">We can close in as little as 7 days or on your timeline. No lender delays, no contingencies — just a smooth, transparent transaction from start to finish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARKETS ===== -->
+<section class="markets" id="markets">
+  <div class="container">
+    <div class="markets-inner">
+
+      <div data-animate>
+        <span class="section-label" data-i18n="markets.label">Our Markets</span>
+        <h2 class="section-title" data-i18n="markets.title">Operating Across 5 Key States</h2>
+        <p class="section-sub" data-i18n="markets.sub">We combine local market intelligence with streamlined operations to find opportunity in every corner of our territory.</p>
+
+        <div class="markets-states">
+          <div class="state-card" data-animate data-delay="1">
+            <div class="state-abbr">NC</div>
+            <div class="state-name" data-i18n="markets.nc">North Carolina</div>
+          </div>
+          <div class="state-card" data-animate data-delay="2">
+            <div class="state-abbr">GA</div>
+            <div class="state-name" data-i18n="markets.ga">Georgia</div>
+          </div>
+          <div class="state-card" data-animate data-delay="3">
+            <div class="state-abbr">PA</div>
+            <div class="state-name" data-i18n="markets.pa">Pennsylvania</div>
+          </div>
+          <div class="state-card" data-animate data-delay="4">
+            <div class="state-abbr">FL</div>
+            <div class="state-name" data-i18n="markets.fl">Florida</div>
+          </div>
+          <div class="state-card" data-animate data-delay="5">
+            <div class="state-abbr">NJ</div>
+            <div class="state-name" data-i18n="markets.nj">New Jersey</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-visual" data-animate data-delay="2">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;position:relative;">
+          <svg viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:100%;height:100%;opacity:0.06;">
+            <path d="M20 60 L60 50 L100 40 L180 35 L240 38 L300 42 L360 50 L380 70 L375 100 L370 140 L360 180 L340 210 L300 230 L260 240 L200 245 L140 240 L80 225 L40 200 L20 170 L10 130 L15 90 Z" fill="#0F7DC2"/>
+          </svg>
+
+          <div style="position:relative;z-index:2;display:flex;flex-direction:column;gap:12px;width:100%;padding:20px;">
+            <div style="display:flex;align-items:center;gap:12px;background:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);border-left:4px solid #0F7DC2;">
+              <div style="width:10px;height:10px;background:#0F7DC2;border-radius:50%;flex-shrink:0;"></div>
+              <div>
+                <div style="font-weight:800;font-size:0.9rem;color:#0D1B2A;" data-i18n="markets.nc">North Carolina</div>
+                <div style="font-size:0.72rem;color:#6B7280;" data-i18n="markets.nc_cities">Charlotte · Raleigh · Greensboro</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;background:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);border-left:4px solid #0F7DC2;">
+              <div style="width:10px;height:10px;background:#0F7DC2;border-radius:50%;flex-shrink:0;"></div>
+              <div>
+                <div style="font-weight:800;font-size:0.9rem;color:#0D1B2A;" data-i18n="markets.ga">Georgia</div>
+                <div style="font-size:0.72rem;color:#6B7280;" data-i18n="markets.ga_cities">Atlanta · Savannah · Augusta</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;background:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);border-left:4px solid #0F7DC2;">
+              <div style="width:10px;height:10px;background:#0F7DC2;border-radius:50%;flex-shrink:0;"></div>
+              <div>
+                <div style="font-weight:800;font-size:0.9rem;color:#0D1B2A;" data-i18n="markets.pa">Pennsylvania</div>
+                <div style="font-size:0.72rem;color:#6B7280;" data-i18n="markets.pa_cities">Philadelphia · Pittsburgh · Allentown</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;background:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);border-left:4px solid #0F7DC2;">
+              <div style="width:10px;height:10px;background:#0F7DC2;border-radius:50%;flex-shrink:0;"></div>
+              <div>
+                <div style="font-weight:800;font-size:0.9rem;color:#0D1B2A;" data-i18n="markets.fl">Florida</div>
+                <div style="font-size:0.72rem;color:#6B7280;" data-i18n="markets.fl_cities">Miami · Orlando · Tampa · Jacksonville</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;background:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.08);border-left:4px solid #0F7DC2;">
+              <div style="width:10px;height:10px;background:#0F7DC2;border-radius:50%;flex-shrink:0;"></div>
+              <div>
+                <div style="font-weight:800;font-size:0.9rem;color:#0D1B2A;" data-i18n="markets.nj">New Jersey</div>
+                <div style="font-size:0.72rem;color:#6B7280;" data-i18n="markets.nj_cities">Newark · Trenton · Camden</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="process-header" data-animate>
+      <span class="section-label" style="background:rgba(15,125,194,0.25);color:#7EC8F4;" data-i18n="process.label">How It Works</span>
+      <h2 class="section-title" data-i18n="process.title">Visualize. Initiate. Innovate.</h2>
+      <p class="section-sub" data-i18n="process.sub">Our three-phase process ensures every property reaches its full potential — quickly and profitably.</p>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step" data-animate data-delay="1">
+        <div class="step-num">01</div>
+        <div class="step-word" data-i18n="process.step1_word">Visualize</div>
+        <h3 data-i18n="process.step1_title">See the Opportunity</h3>
+        <p data-i18n="process.step1_desc">We analyze market data, neighborhood trends, and property conditions to identify where value is hidden — and what it takes to unlock it.</p>
+      </div>
+
+      <div class="process-step" data-animate data-delay="2">
+        <div class="step-num">02</div>
+        <div class="step-word" data-i18n="process.step2_word">Initiate</div>
+        <h3 data-i18n="process.step2_title">Move with Purpose</h3>
+        <p data-i18n="process.step2_desc">We make fast, fair offers and close on your schedule. Once acquired, our vetted contractor network mobilizes immediately to begin the transformation.</p>
+      </div>
+
+      <div class="process-step" data-animate data-delay="3">
+        <div class="step-num">03</div>
+        <div class="step-word" data-i18n="process.step3_word">Innovate</div>
+        <h3 data-i18n="process.step3_title">Deliver Results</h3>
+        <p data-i18n="process.step3_desc">We don't just flip houses — we modernize and revitalize them. Every renovation is designed to maximize return while genuinely improving the community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="portfolio-header" data-animate>
+      <div>
+        <span class="section-label" data-i18n="portfolio.label">Our Work</span>
+        <h2 class="section-title" data-i18n="portfolio.title">Recent Transformations</h2>
+      </div>
+      <a href="#contact" class="btn btn-primary" style="white-space:nowrap;" data-i18n="portfolio.cta">Work With Us</a>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-card" data-animate data-delay="1">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#ddeeff 0%,#b8d8f5 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-sold" data-i18n="portfolio.sold">Sold</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card1_title">3BR Colonial — Full Gut Rehab</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Charlotte, NC</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.nc">North Carolina</span></span>
+            <span class="portfolio-roi">+38% ROI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-animate data-delay="2">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#d0eeff 0%,#a8ccee 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-sold" data-i18n="portfolio.sold">Sold</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card2_title">4BR Ranch — Kitchen &amp; Bath Reno</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Atlanta, GA</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.ga">Georgia</span></span>
+            <span class="portfolio-roi">+41% ROI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-animate data-delay="3">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#e8f4ff 0%,#c5dff5 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-active" data-i18n="portfolio.active">Active</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card3_title">Twin Home — Full Renovation</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Philadelphia, PA</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.pa">Pennsylvania</span></span>
+            <span class="portfolio-roi" data-i18n="portfolio.in_progress">In Progress</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-animate data-delay="1">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#d5eeff 0%,#aed4f5 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-sold" data-i18n="portfolio.sold">Sold</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card4_title">3BR Bungalow — Cosmetic + Systems</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Orlando, FL</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.fl">Florida</span></span>
+            <span class="portfolio-roi">+29% ROI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-animate data-delay="2">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#ddf0ff 0%,#b5d8f5 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-pending" data-i18n="portfolio.pending">Pending</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card5_title">2BR Condo — Interior Overhaul</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Newark, NJ</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.nj">New Jersey</span></span>
+            <span class="portfolio-roi">+33% Projected</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-animate data-delay="3">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#e0f2ff 0%,#b8dcf8 100%);">
+          <div class="portfolio-img-icon">&#127968;</div>
+          <span class="portfolio-badge badge-sold" data-i18n="portfolio.sold">Sold</span>
+        </div>
+        <div class="portfolio-info">
+          <h4 data-i18n="portfolio.card6_title">4BR Colonial — Complete Rehab</h4>
+          <p style="font-size:0.82rem;color:#6B7280;margin-top:4px;">Raleigh, NC</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-state">&#128205; <span data-i18n="markets.nc">North Carolina</span></span>
+            <span class="portfolio-roi">+44% ROI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="why-us" id="about">
+  <div class="container">
+    <div class="why-inner">
+
+      <div data-animate>
+        <span class="section-label" data-i18n="why.label">Why VII Realty</span>
+        <h2 class="section-title" data-i18n="why.title">Built on Trust, Speed &amp; Results</h2>
+        <p class="section-sub" data-i18n="why.sub">We've built our reputation by doing right by sellers, contractors, and communities alike.</p>
+
+        <div class="why-features">
+          <div class="why-feature">
+            <div class="why-feature-icon">&#9889;</div>
+            <div>
+              <h4 data-i18n="why.feat1_title">Close in 7–14 Days</h4>
+              <p data-i18n="why.feat1_desc">No bank delays, no inspection contingencies, no waiting. We move fast so you can move on.</p>
+            </div>
+          </div>
+
+          <div class="why-feature">
+            <div class="why-feature-icon">&#128176;</div>
+            <div>
+              <h4 data-i18n="why.feat2_title">Cash Offers, No Fees</h4>
+              <p data-i18n="why.feat2_desc">No agent commissions, no closing costs deducted from your offer. What we offer is what you receive.</p>
+            </div>
+          </div>
+
+          <div class="why-feature">
+            <div class="why-feature-icon">&#127775;</div>
+            <div>
+              <h4 data-i18n="why.feat3_title">As-Is Purchases</h4>
+              <p data-i18n="why.feat3_desc">Sell your home in any condition — no repairs, no cleaning, no staging required. We handle everything after closing.</p>
+            </div>
+          </div>
+
+          <div class="why-feature">
+            <div class="why-feature-icon">&#129309;</div>
+            <div>
+              <h4 data-i18n="why.feat4_title">Local Market Expertise</h4>
+              <p data-i18n="why.feat4_desc">Deep roots in each of our 5 markets means our offers reflect real local value — fair to you, sustainable for us.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metric-cards" data-animate data-delay="2">
+        <div class="metric-card">
+          <div class="metric-num" data-target="150" data-suffix="+">0+</div>
+          <div class="metric-label" data-i18n="why.metric1_label">Properties Acquired</div>
+        </div>
+        <div class="metric-card metric-card-accent">
+          <div class="metric-num" data-target="5" data-suffix="">0</div>
+          <div class="metric-label" data-i18n="why.metric2_label">Active States</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num" data-target="14" data-suffix=" Days" data-i18n-suffix="why.metric3_suffix">0 Days</div>
+          <div class="metric-label" data-i18n="why.metric3_label">Avg. Close Time</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num" data-target="98" data-suffix="%">0%</div>
+          <div class="metric-label" data-i18n="why.metric4_label">Seller Satisfaction</div>
+        </div>
+        <div class="metric-card" style="grid-column:span 2;">
+          <div class="metric-num" data-target="34" data-prefix="~" data-suffix="% ROI">~0% ROI</div>
+          <div class="metric-label" data-i18n="why.metric5_label">Average Return Per Project</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="container" style="position:relative;z-index:1;">
+    <div data-animate>
+      <h2 data-i18n="cta.title">Ready to Sell Your Property?</h2>
+      <p data-i18n="cta.desc">Get a no-obligation cash offer in 24 hours. We buy homes in any condition, anywhere in our markets.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-white" data-i18n-html="cta.btn1">&#128222; Request a Cash Offer</a>
+        <a href="mailto:info@viirealty.com" class="btn btn-outline" data-i18n="cta.btn2">info@viirealty.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+
+      <div data-animate>
+        <span class="section-label" data-i18n="contact.label">Contact Us</span>
+        <h2 class="section-title" data-i18n="contact.title">Let's Talk About Your Property</h2>
+        <p class="section-sub" data-i18n="contact.sub">Whether you're looking to sell fast, explore a partnership, or learn more about our markets — we'd love to hear from you.</p>
+
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="contact-icon">&#9993;</div>
+            <div>
+              <h4 data-i18n="contact.email_label">Email</h4>
+              <p>info@viirealty.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon">&#128205;</div>
+            <div>
+              <h4 data-i18n="contact.markets_label">Active Markets</h4>
+              <p>NC · GA · PA · FL · NJ</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon">&#9889;</div>
+            <div>
+              <h4 data-i18n="contact.response_label">Response Time</h4>
+              <p data-i18n="contact.response_val">Cash offer within 24 hours</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form" data-animate data-delay="2">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName" data-i18n="contact.first_name">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" data-i18n-placeholder="contact.first_name_ph" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName" data-i18n="contact.last_name">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Smith" data-i18n-placeholder="contact.last_name_ph" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email" data-i18n="contact.email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone" data-i18n="contact.phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="propertyAddress" data-i18n="contact.address">Property Address</label>
+            <input type="text" id="propertyAddress" name="propertyAddress" placeholder="123 Main St, Charlotte, NC" data-i18n-placeholder="contact.address_ph" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="state" data-i18n="contact.state">State</label>
+              <select id="state" name="state">
+                <option value="" data-i18n="contact.state_ph">Select a state</option>
+                <option value="NC" data-i18n="markets.nc">North Carolina</option>
+                <option value="GA" data-i18n="markets.ga">Georgia</option>
+                <option value="PA" data-i18n="markets.pa">Pennsylvania</option>
+                <option value="FL" data-i18n="markets.fl">Florida</option>
+                <option value="NJ" data-i18n="markets.nj">New Jersey</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="interest" data-i18n="contact.interest">I'm Interested In</label>
+              <select id="interest" name="interest">
+                <option value="" data-i18n="contact.interest_ph">Select an option</option>
+                <option value="sell" data-i18n="contact.interest_sell">Selling My Property</option>
+                <option value="partner" data-i18n="contact.interest_partner">Partnership Opportunity</option>
+                <option value="invest" data-i18n="contact.interest_invest">Investment Inquiry</option>
+                <option value="other" data-i18n="contact.interest_other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="contact.message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your property or how we can help..." data-i18n-placeholder="contact.message_ph"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center;padding:16px;" data-i18n="contact.submit">
+            Send Message &#8594;
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" style="margin-bottom:0;">
+          <img src="images/image.png" alt="ViiRealty" class="site-logo" />
+        </a>
+        <p data-i18n="footer.desc">Real estate solutions focused on redevelopment and improving communities across the Southeast and Mid-Atlantic United States.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.services_title">Services</h4>
+        <ul>
+          <li><a href="#services" data-i18n="footer.svc1">Property Acquisition</a></li>
+          <li><a href="#services" data-i18n="footer.svc2">Renovation &amp; Rehab</a></li>
+          <li><a href="#services" data-i18n="footer.svc3">Investment Strategy</a></li>
+          <li><a href="#services" data-i18n="footer.svc4">Community Development</a></li>
+          <li><a href="#services" data-i18n="footer.svc5">Fast Closings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.markets_title">Markets</h4>
+        <ul>
+          <li><a href="#markets" data-i18n="markets.nc">North Carolina</a></li>
+          <li><a href="#markets" data-i18n="markets.ga">Georgia</a></li>
+          <li><a href="#markets" data-i18n="markets.pa">Pennsylvania</a></li>
+          <li><a href="#markets" data-i18n="markets.fl">Florida</a></li>
+          <li><a href="#markets" data-i18n="markets.nj">New Jersey</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.company_title">Company</h4>
+        <ul>
+          <li><a href="#about" data-i18n="footer.comp1">About VII Realty</a></li>
+          <li><a href="#process" data-i18n="footer.comp2">Our Process</a></li>
+          <li><a href="#portfolio" data-i18n="footer.comp3">Portfolio</a></li>
+          <li><a href="#contact" data-i18n="footer.comp4">Contact</a></li>
+          <li><a href="mailto:info@viirealty.com">info@viirealty.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">&copy; 2026 VII Realty. All rights reserved.</span>
+      <span class="footer-tagline" data-i18n="footer.tagline">Real Estate Solutions &bull; Redevelopment &bull; Improving Communities</span>
+      <span>
+        <a href="#" style="color:rgba(255,255,255,0.4);margin-right:16px;" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,0.4);" data-i18n="footer.terms">Terms of Service</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/translations.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>
