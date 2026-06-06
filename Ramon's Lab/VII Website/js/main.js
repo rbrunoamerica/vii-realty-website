@@ -155,17 +155,37 @@ if (form) {
     e.preventDefault();
     var btn = document.getElementById('submitBtn');
     var t = translations[currentLang];
+
     btn.textContent = getVal(t, 'contact.sending');
     btn.disabled = true;
-    setTimeout(function() {
-      btn.textContent = getVal(t, 'contact.sent');
-      btn.style.background = '#10B981';
-      form.reset();
-      setTimeout(function() {
-        btn.textContent = getVal(t, 'contact.submit');
-        btn.style.background = '';
+
+    var formData = new FormData(form);
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData
+    })
+    .then(function(res) { return res.json(); })
+    .then(function(data) {
+      if (data.success) {
+        btn.textContent = getVal(t, 'contact.sent');
+        btn.style.background = '#10B981';
+        form.reset();
+        setTimeout(function() {
+          btn.textContent = getVal(t, 'contact.submit');
+          btn.style.background = '';
+          btn.disabled = false;
+        }, 3000);
+      } else {
+        btn.textContent = 'Error — try again';
+        btn.style.background = '#EF4444';
         btn.disabled = false;
-      }, 3000);
-    }, 1200);
+      }
+    })
+    .catch(function() {
+      btn.textContent = 'Error — try again';
+      btn.style.background = '#EF4444';
+      btn.disabled = false;
+    });
   });
 }

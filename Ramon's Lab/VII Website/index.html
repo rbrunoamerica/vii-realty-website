@@ -568,7 +568,11 @@
       </div>
 
       <div class="contact-form" data-animate data-delay="2">
-        <form id="contactForm">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="e36fd74f-6c01-4e2a-8726-b9f1bb9c3a1c" />
+          <input type="hidden" name="subject" value="New Lead — VII Realty" />
+          <input type="hidden" name="from_name" value="VII Realty Website" />
+          <input type="hidden" name="redirect" value="false" />
           <div class="form-row">
             <div class="form-group">
               <label for="firstName" data-i18n="contact.first_name">First Name</label>
